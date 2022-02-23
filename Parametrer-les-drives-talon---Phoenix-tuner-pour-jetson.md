@@ -1,7 +1,13 @@
 First install WPIlib in the jetson:
-1. Download the installation file from github 
-> https://github.com/wpilibsuite/allwpilib/releases
-2. Install it : 
-> https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/index.html
+1. Clone the repo from github 
+> https://github.com/wpilibsuite/allwpilib
+2. Install it (See README and README-CMAKE):
+`
+cd
+mkdir wpilib
+cd ./wpilib
+cmake ~/<path_to_wpilib_repo> -DWITH_JAVA=OFF
+make
+`
 
 https://docs.ctre-phoenix.com/en/stable/ch06b_PrepLinuxRobot.html
