@@ -8,6 +8,7 @@
 
 2. Install it (See README and README-CMAKE):
 ``` bash
+sudo apt install openjdk-11-jdk
 cd
 mkdir wpilib
 cd ./wpilib
