@@ -12,7 +12,7 @@ cd
 mkdir wpilib
 cd ./wpilib
 cmake ~/<path_to_wpilib_repo> -DWITH_JAVA=OFF
-make
+make -j6
 ```
 
 https://docs.ctre-phoenix.com/en/stable/ch06b_PrepLinuxRobot.html
