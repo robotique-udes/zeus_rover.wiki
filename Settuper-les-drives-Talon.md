@@ -3,9 +3,10 @@
 
 
 ## Install WPIlib in the jetson:
-1.1. Clone the repo from github 
+1. Clone the repo from github 
 > https://github.com/wpilibsuite/allwpilib
-1.2. Install it (See README and README-CMAKE):
+
+2. Install it (See README and README-CMAKE):
 ``` bash
 cd
 mkdir wpilib
