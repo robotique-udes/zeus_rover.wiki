@@ -1,7 +1,11 @@
-First install WPIlib in the jetson:
-1. Clone the repo from github 
+## Settuper CAN-bus sur Jetson
+[CanBus Server (installed on Jetson).pdf](https://github.com/STEVE-Rover/steve_rover/files/8099213/CanBus.Server.installed.on.Jetson.pdf)
+
+
+## Install WPIlib in the jetson:
+1.1. Clone the repo from github 
 > https://github.com/wpilibsuite/allwpilib
-2. Install it (See README and README-CMAKE):
+1.2. Install it (See README and README-CMAKE):
 ``` bash
 cd
 mkdir wpilib
