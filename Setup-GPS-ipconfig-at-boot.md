@@ -3,3 +3,4 @@ Since the GPS keeps having a new MAC address given, at boot it will set a fix ip
 
 
 https://www.linode.com/docs/guides/start-service-at-boot/
+https://askubuntu.com/questions/624396/remove-network-interface-permanently
