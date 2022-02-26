@@ -1,0 +1,24 @@
+1. Create a new service file
+    ```bash
+    sudo nano /etc/systemd/system/port_permission.service
+    ```
+
+2. In the file, copy the following inside the file:
+    ```
+    [Unit]
+    Description=Port permission for the GPS.
+
+    [Service]
+    Type=simple
+    ExecStart=/bin/bash /home/zeus/catkin_ws/src/steve_rover/port_permission.sh
+
+    [Install]
+    WantedBy=multi-user.target
+    ```
+    Save and exit.
+
+3. Enable the service
+    ```bash
+     sudo systemctl enable port_permission.service
+    ```
+    Reboot
