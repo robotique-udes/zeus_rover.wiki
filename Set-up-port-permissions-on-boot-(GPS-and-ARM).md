@@ -3,7 +3,7 @@
     sudo nano /etc/systemd/system/port_permission.service
     ```
 
-2. In the file, copy the following inside the file:
+2. In the file, copy the following inside the file: (If its for the arm change the root to /home/zeus/catkin_ws/src/zeus_arm/port_permission.sh)
     ```
     [Unit]
     Description=Port permission for the GPS.
