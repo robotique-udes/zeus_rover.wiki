@@ -29,6 +29,3 @@ sudo gpasswd --add ${USER} dialout
      sudo systemctl enable port_permission.service
     ```
     Reboot
-
-
-OR https://forum.arduino.cc/t/permission-denied-on-dev-ttyacm0/475568/4
