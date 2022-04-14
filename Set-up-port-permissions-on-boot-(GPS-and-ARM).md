@@ -1,3 +1,10 @@
+## Set up serial port permissions
+To setup the permissions, the `zeus` user needs to be added to the `dialout` group.
+```bash
+sudo gpasswd --add ${USER} dialout
+```
+
+## Enable SPI devices on boot
 1. Create a new service file
     ```bash
     sudo nano /etc/systemd/system/port_permission.service
