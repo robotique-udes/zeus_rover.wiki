@@ -1,20 +1,13 @@
-## Settuper CAN-bus sur Jetson
-[CanBus Server (installed on Jetson).pdf](https://github.com/STEVE-Rover/steve_rover/files/8099213/CanBus.Server.installed.on.Jetson.pdf)
-
-
-## Install WPIlib in the jetson:
-1. Clone the repo from github 
-> https://github.com/wpilibsuite/allwpilib
-
-2. Install it (See README and README-CMAKE):
-``` bash
-sudo apt install openjdk-11-jdk
-cd
-mkdir wpilib
-cd ./wpilib
-cmake ~/<path_to_wpilib_repo> -DWITH_JAVA=OFF
-make -j6
-sudo make install
+## Setup hot swapping
+```bash
+allow-hotplug can0
+iface can0 can static
+bitrate 1000000
+up /sbin/ip link set $IFACE down
+up /sbin/ip link set $IFACE up type can
 ```
 
-https://docs.ctre-phoenix.com/en/stable/ch06b_PrepLinuxRobot.html
+## Validating SocketCan functionality
+1. `sudo apt install can-utils`
+2. `cansend can0 999#DEADBEEF` Your Talons should now blink orange since a valid CAN message has been sent
+3. `candump can0` You should now see a continuous stream of messages coming from the Talons
