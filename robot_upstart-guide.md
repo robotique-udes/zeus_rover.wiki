@@ -1,6 +1,4 @@
-# zeus_upstart
-This package is to setup the launchfile that will be called at start up.<br>
-To launch a launch file on startup, the `robot_upstart` package is used. Use install script to create service : http://docs.ros.org/en/jade/api/robot_upstart/html/install.html
+The [robot_upstart](http://wiki.ros.org/robot_upstart) package is used to make a launch file execute on startup by making it into a service.
 
 ## Create service
 ```bash
