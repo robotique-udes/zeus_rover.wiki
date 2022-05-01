@@ -83,3 +83,5 @@ roslaunch steve_viz model.launch
 ```
 To control the rover with a gamepad:
 ```bash
+roslaunch steve_control teleop_gamepad.launch
+```
