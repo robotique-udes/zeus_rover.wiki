@@ -61,8 +61,8 @@ This is the pinout of the GPIO on a Jetson Xavier NX. Pin 1 is the one closest t
 | -----------  | -----------   |
 | VCC (3.3v)   | 1             |
 | GND          | 6             |
-| SCL/SCLK     | 28 (I2C Bus 1)|
-| SDA/SDI      | 27 (I2C Bus 1)|
+| SCL/SCLK (blue)    | 28 (I2C Bus 1)|
+| SDA/SDI (orange)   | 27 (I2C Bus 1)|
 
 
 ## Conclusion
