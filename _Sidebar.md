@@ -7,5 +7,6 @@
 6. [Set up port permissions on boot](Set-up-port-permissions-on-boot)
 7. [robot_upstart guide](robot_upstart-guide)
 8. [IMU calibration](IMU-calibration)
-9. [Emlid Reach GPS setup](Emlid-Reach-GPS-setup)
-10. [Making backup images](Making-backup-images)
+9. [Notes on IMU (magnetometer) installation and calibration](Notes-on-IMU-(magnetometer)-installation-and-calibration)
+10. [Emlid Reach GPS setup](Emlid-Reach-GPS-setup)
+11. [Making backup images](Making-backup-images)
