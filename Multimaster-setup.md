@@ -8,6 +8,6 @@
 3. Close the terminal you were using and open a new one so that the changes you made to `~/.bashrc` are applied.
 4. Launch the multimaster nodes
     ```bash
-    roslaunch steve_control multimaster.launch
+    roslaunch zeus_control multimaster.launch
     ```
 You can now discover other ROS masters in your network that are currently running the multimaster nodes. To verify: `rostopic list`

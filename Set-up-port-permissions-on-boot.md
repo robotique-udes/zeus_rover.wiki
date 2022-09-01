@@ -17,7 +17,7 @@ sudo gpasswd --add ${USER} dialout
 
     [Service]
     Type=simple
-    ExecStart=/bin/bash /home/zeus/catkin_ws/src/steve_rover/port_permission.sh
+    ExecStart=/bin/bash /home/zeus/catkin_ws/src/zeus_rover/port_permission.sh
 
     [Install]
     WantedBy=multi-user.target

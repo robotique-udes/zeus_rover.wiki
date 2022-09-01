@@ -16,14 +16,14 @@
 
 5. Install non-ros dependencies: 
     ```bash
-    cd ~catkin_ws/src/steve_rover
+    cd ~catkin_ws/src/zeus_rover
     ./installation.sh
     ```
 
 6. Clone the other repos using vcstool. (**Note**: there are two dependency lists, one in SSH and the other in HTTPS. For development, SSH is recommended):
     ```bash
     cd ~catkin_ws/src/
-    vcs import < steve_rover/dependencies_ssh.repos
+    vcs import < zeus_rover/dependencies_ssh.repos
     ```
     All of the dependent repos should now be cloned on the right branches
 
@@ -36,7 +36,7 @@
     * If you have added a repo and need to add it to the list of dependencies, first clone it, then:
         ```bash
         cd ~catkin_ws/src/
-        vcs export > steve_rover/dependencies_ssh.repos
+        vcs export > zeus_rover/dependencies_ssh.repos
         ```
         **Important**: When modifying the dependency list, make sure that the HTTPS AND SSH lists are identical except for the url prefixes.
         **Important**: This repo should not be in the list since it is already cloned when importing.
@@ -71,17 +71,17 @@
 ## Launching the Gazebo simulation
 To launch the gazebo simulation, execute this command
 ```bash
-roslaunch steve_gazebo steve_mars1.launch
+roslaunch zeus_gazebo zeus_mars1.launch
 ```
 To view the robot and sensor data in RViz:
 ```bash
-roslaunch steve_viz rviz.launch
+roslaunch zeus_viz rviz.launch
 ```
 To view only the rover model without gazebo:
 ```bash
-roslaunch steve_viz model.launch
+roslaunch zeus_viz model.launch
 ```
 To control the rover with a gamepad:
 ```bash
-roslaunch steve_control teleop_gamepad.launch
+roslaunch zeus_control teleop_gamepad.launch
 ```
