@@ -71,7 +71,7 @@
 ## Launching the Gazebo simulation
 To launch the gazebo simulation, execute this command
 ```bash
-roslaunch steve_gazebo steve_mars.launch
+roslaunch steve_gazebo steve_mars1.launch
 ```
 To view the robot and sensor data in RViz:
 ```bash
