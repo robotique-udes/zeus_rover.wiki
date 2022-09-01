@@ -61,12 +61,18 @@
     
 9. Go to the root of the workspace and execute `catkin_make` to compile the packages. 
 
-    **Note**: Compiling ROS packages that require opencv as an include directory will return an error on a Jetson because it is not installed at the same place it usually is on other systems. To fix this, run this line: 
+    **Note 1**: Compiling ROS packages that require opencv as an include directory will return an error on a Jetson because it is not installed at the same place it usually is on other systems. To fix this, run this line: 
     ```bash
     sudo ln -s /usr/include/opencv4/opencv2/ /usr/include/opencv
     ```
         
     source: https://answers.ros.org/question/199279/installation-from-source-fails-because-of-cv_bridge-include-dir/
+
+    **Note 2**: It is possible that the compilation saying that it can't find a file related to the `ros_talon` package. To fix this, launch the compilation with a single worker with the following command:
+    ```
+    catkin_make -j1
+    ```
+    After the first successful compilation, you should be able to use as many workers as you want without any issues.
 
 ## Launching the Gazebo simulation
 To launch the gazebo simulation, execute this command
