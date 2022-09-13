@@ -10,3 +10,5 @@
 9. [Notes on IMU (magnetometer) installation and calibration](Notes-on-IMU-(magnetometer)-installation-and-calibration)
 10. [Emlid Reach GPS setup](Emlid-Reach-GPS-setup)
 11. [Making backup images](Making-backup-images)
+12. [Teleoperating the rover](Teleoperating-the-rover.md)
+13. [Autonomous navigation](Autonomous-navigation)
