@@ -12,3 +12,4 @@
 11. [Making backup images](Making-backup-images)
 12. [Teleoperating the rover](Teleoperating-the-rover)
 13. [Autonomous navigation](Autonomous-navigation)
+14. [List of IP addresses](List-of-ip-addresses)
