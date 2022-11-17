@@ -52,3 +52,4 @@ If the rover isn't responding to gamepad commands:
 - Make sure you can ping the rover.
 - Use `rostopic echo` to make sure the commands are reaching the rover.
 - Check the watchdog status to make sure it is working properly and that all topics it is monitoring are publishing at the correct rate.
+- If messages published from a node running on the base station computer aren't being received by the rover computers, make sure you have followed the multimaster setup guide correctly. If the problem persists, try restarting every computer and try again.
