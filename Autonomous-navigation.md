@@ -30,4 +30,6 @@ The autonomous navigation relies on RTK GPS data for positionning so you need to
     ```bash
     roslaunch zeus_nav autonomous_navigation.launch
     ```
-3. Follow the instructions in the [goal_manager usage documentation](https://github.com/STEVE-Rover/goal_manager#usage). 
+3. A custom rqt plugin name [rqt_autonomous_nav] will open allowing you to operate the autonomous navigation. This is the simplest and most intuitive way of using the autonomous navigation functionalities.
+    ![rqt_autonomous_nav image](images/rqt_autonomous_nav.png?raw=true)
+4. (Optional) It is also possible to use the autonomous navigation without the rqt plugin, but it is more complicated. For more information, follow the instructions in the [goal_manager usage documentation](https://github.com/STEVE-Rover/goal_manager#usage). 
