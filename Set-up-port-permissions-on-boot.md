@@ -26,6 +26,6 @@ sudo gpasswd --add ${USER} dialout
 
 3. Enable the service
     ```bash
-     sudo systemctl enable port_permission.service
+    sudo systemctl enable port_permission.service
     ```
     Reboot
